@@ -1,3 +1,5 @@
+MONGO_URI= mongodb+srv://Belal:Belal9934160731@cluster0.f1xdali.mongodb.net/project-01
+IMAGEKIT_PRIVATE_KEY= private_vkDMiYcFQa4NDwTJVsOlHmCBecM=
 # Logs
 logs
 *.log
